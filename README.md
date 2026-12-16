@@ -160,3 +160,36 @@ This project demonstrates a practical three-tier application deployment workflow
 ## Repository
 
 [BlogReact – GitHub](https://github.com/priyamuthu062105-lang/BlogReact)
+
+## Project Screenshots
+
+The following screenshots show the CI/CD pipeline, security scans, Kubernetes deployment, persistent storage, and running frontend application.
+
+### 1. Frontend HTTP 200 Response
+![Frontend HTTP 200](screenshots/01-frontend-http-200.png)
+
+### 2. Jenkins Build #6 Console
+![Jenkins Build Console](screenshots/02-jenkins-build-6-console.png)
+
+### 3. Kubernetes Workloads, Pods and Services
+![Kubernetes Workloads](screenshots/03-kubernetes-workloads-pods-services.png)
+
+### 4. MySQL Persistent Volume Claim
+![MySQL PVC](screenshots/04-mysql-pvc-bound.png)
+
+### 5. Jenkins Dashboard
+![Jenkins Dashboard](screenshots/05-jenkins-dashboard-build-6.png)
+
+### 6. Jenkins Build Details
+![Jenkins Build Details](screenshots/06-jenkins-build-6-details.png)
+
+### 7. Trivy Backend Image Scan
+![Trivy Backend Scan](screenshots/07-trivy-backend-image-scan-build-6.png)
+
+### 8. Trivy Frontend Image Scan
+![Trivy Frontend Scan](screenshots/08-trivy-frontend-image-scan-build-6.png)
+
+### 9. BlogReact Frontend Application
+![BlogReact Frontend](screenshots/09-blogreact-frontend-browser.png)
+
+**Deployment note:** The screenshots document a local k3d Kubernetes deployment, not an Amazon EKS deployment.
